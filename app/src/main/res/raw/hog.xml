@@ -1,0 +1,1275 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<cascade>
+  <stageType>BOOST</stageType>
+  <featureType>HOG</featureType>
+  <height>32</height>
+  <width>32</width>
+  <stageParams>
+    <boostType>GAB</boostType>
+    <minHitRate>9.9500000476837158e-01</minHitRate>
+    <maxFalseAlarm>5.0000000000000000e-01</maxFalseAlarm>
+    <weightTrimRate>9.4999998807907104e-01</weightTrimRate>
+    <maxDepth>1</maxDepth>
+    <maxWeakCount>100</maxWeakCount></stageParams>
+  <featureParams>
+    <maxCatCount>0</maxCatCount>
+    <featSize>36</featSize></featureParams>
+  <stageNum>15</stageNum>
+  <stages>
+    <!-- stage 0 -->
+    <_>
+      <maxWeakCount>5</maxWeakCount>
+      <stageThreshold>-1.6290795803070068e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 60 4.9093894660472870e-02</internalNodes>
+          <leafValues>
+            -8.6391752958297729e-01 1.2328767031431198e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 110 2.5692287832498550e-02</internalNodes>
+          <leafValues>
+            -7.8888338804244995e-01 2.6010835170745850e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 46 2.9259644448757172e-02</internalNodes>
+          <leafValues>
+            -5.7733964920043945e-01 5.5585783720016479e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 50 2.5658451020717621e-02</internalNodes>
+          <leafValues>
+            3.8673302531242371e-01 -7.3031479120254517e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 38 3.5097591578960419e-02</internalNodes>
+          <leafValues>
+            3.4417062997817993e-01 -7.5137585401535034e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 1 -->
+    <_>
+      <maxWeakCount>3</maxWeakCount>
+      <stageThreshold>-1.8018488883972168e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 18 2.3790422827005386e-02</internalNodes>
+          <leafValues>
+            -9.5232421159744263e-01 -3.4285712987184525e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 102 2.7104493230581284e-02</internalNodes>
+          <leafValues>
+            -8.1197416782379150e-01 3.6131888628005981e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 86 3.9963219314813614e-03</internalNodes>
+          <leafValues>
+            -9.5558893680572510e-01 3.4716856479644775e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 2 -->
+    <_>
+      <maxWeakCount>6</maxWeakCount>
+      <stageThreshold>-2.1330089569091797e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 46 4.0500670671463013e-02</internalNodes>
+          <leafValues>
+            -8.4502619504928589e-01 -1.7094017937779427e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 39 1.3726470991969109e-02</internalNodes>
+          <leafValues>
+            -7.2363996505737305e-01 2.6519718766212463e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 105 2.8823748230934143e-02</internalNodes>
+          <leafValues>
+            -6.6165393590927124e-01 3.1822815537452698e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 60 2.5435941293835640e-02</internalNodes>
+          <leafValues>
+            -6.0550200939178467e-01 3.2037323713302612e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 18 1.9113928079605103e-02</internalNodes>
+          <leafValues>
+            -5.9297519922256470e-01 3.7133237719535828e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 102 2.7418145909905434e-02</internalNodes>
+          <leafValues>
+            -4.8422130942344666e-01 3.0695128440856934e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 3 -->
+    <_>
+      <maxWeakCount>7</maxWeakCount>
+      <stageThreshold>-2.1910095214843750e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 105 5.5144160985946655e-02</internalNodes>
+          <leafValues>
+            -8.3783781528472900e-01 1.3684210181236267e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 58 4.1965253651142120e-02</internalNodes>
+          <leafValues>
+            -6.3218718767166138e-01 4.7719797492027283e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 99 2.2192616015672684e-02</internalNodes>
+          <leafValues>
+            -6.9528484344482422e-01 2.6106753945350647e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 65 2.0006971433758736e-02</internalNodes>
+          <leafValues>
+            -5.9482580423355103e-01 3.2759907841682434e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 54 1.7616471275687218e-02</internalNodes>
+          <leafValues>
+            2.7988931536674500e-01 -7.1325975656509399e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 75 4.4135194271802902e-02</internalNodes>
+          <leafValues>
+            -3.0383846163749695e-01 6.1868578195571899e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 18 2.9941305518150330e-02</internalNodes>
+          <leafValues>
+            -5.1630985736846924e-01 3.5033169388771057e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 4 -->
+    <_>
+      <maxWeakCount>4</maxWeakCount>
+      <stageThreshold>-1.6824482679367065e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 6 1.4888327568769455e-02</internalNodes>
+          <leafValues>
+            5.2542370557785034e-01 -8.9328062534332275e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 56 2.1624328568577766e-02</internalNodes>
+          <leafValues>
+            4.7192013263702393e-01 -8.1896591186523438e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 99 4.7189965844154358e-02</internalNodes>
+          <leafValues>
+            -6.2522703409194946e-01 7.7223938703536987e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 57 1.0662445798516273e-02</internalNodes>
+          <leafValues>
+            6.7814975976943970e-01 -6.3586068153381348e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 5 -->
+    <_>
+      <maxWeakCount>5</maxWeakCount>
+      <stageThreshold>-1.8201478719711304e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 87 5.0585404038429260e-02</internalNodes>
+          <leafValues>
+            -8.4600001573562622e-01 1.8518517911434174e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 6 2.3178244009613991e-02</internalNodes>
+          <leafValues>
+            2.3182506859302521e-01 -8.0135333538055420e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 5 1.0386563837528229e-02</internalNodes>
+          <leafValues>
+            2.7767464518547058e-01 -6.2439638376235962e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 106 9.5211984589695930e-03</internalNodes>
+          <leafValues>
+            -9.1545468568801880e-01 1.6230189800262451e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 71 1.5847727656364441e-02</internalNodes>
+          <leafValues>
+            3.5405671596527100e-01 -6.1277103424072266e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 6 -->
+    <_>
+      <maxWeakCount>10</maxWeakCount>
+      <stageThreshold>-1.8647263050079346e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 71 8.3739571273326874e-03</internalNodes>
+          <leafValues>
+            -4.0803381800651550e-01 -8.6312848329544067e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 39 1.8910244107246399e-02</internalNodes>
+          <leafValues>
+            -6.1504971981048584e-01 1.7091916501522064e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 99 4.0450949221849442e-02</internalNodes>
+          <leafValues>
+            -4.7822871804237366e-01 3.3531424403190613e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 31 1.2539243325591087e-02</internalNodes>
+          <leafValues>
+            -6.1466079950332642e-01 3.0388283729553223e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 92 9.9295005202293396e-03</internalNodes>
+          <leafValues>
+            2.9652702808380127e-01 -4.9679264426231384e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 115 1.4098791405558586e-02</internalNodes>
+          <leafValues>
+            -7.8032308816909790e-01 1.7933091521263123e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 104 3.6718167364597321e-02</internalNodes>
+          <leafValues>
+            -3.7523096799850464e-01 3.3478003740310669e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 52 1.0726498439908028e-02</internalNodes>
+          <leafValues>
+            -4.5462426543235779e-01 2.3710516095161438e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 62 1.3539028353989124e-02</internalNodes>
+          <leafValues>
+            2.3435242474079132e-01 -5.6315398216247559e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 18 4.3970197439193726e-02</internalNodes>
+          <leafValues>
+            -3.5934272408485413e-01 3.3610576391220093e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 7 -->
+    <_>
+      <maxWeakCount>12</maxWeakCount>
+      <stageThreshold>-2.0417430400848389e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 111 5.4196786135435104e-02</internalNodes>
+          <leafValues>
+            -8.2322710752487183e-01 -4.6296294778585434e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 108 3.2885320484638214e-02</internalNodes>
+          <leafValues>
+            -6.2858420610427856e-01 2.5352588295936584e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 97 1.2540192343294621e-02</internalNodes>
+          <leafValues>
+            -7.8408569097518921e-01 1.7736910283565521e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 95 7.7820941805839539e-03</internalNodes>
+          <leafValues>
+            -8.5010224580764771e-01 1.4768181741237640e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 88 4.4650264084339142e-02</internalNodes>
+          <leafValues>
+            -3.3725166320800781e-01 3.9888960123062134e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 32 1.9669167697429657e-02</internalNodes>
+          <leafValues>
+            -5.2127087116241455e-01 2.3087975382804871e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 59 2.2132594138383865e-02</internalNodes>
+          <leafValues>
+            1.3832092285156250e-01 -7.5532108545303345e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 7 1.4326495118439198e-02</internalNodes>
+          <leafValues>
+            2.1428363025188446e-01 -4.5361331105232239e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 86 7.0077190175652504e-03</internalNodes>
+          <leafValues>
+            -6.8668943643569946e-01 1.4598287642002106e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 83 5.0940562039613724e-02</internalNodes>
+          <leafValues>
+            -2.4109123647212982e-01 4.4919607043266296e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 75 4.5456431806087494e-02</internalNodes>
+          <leafValues>
+            -2.4904271960258484e-01 4.8409098386764526e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 18 4.1978560388088226e-02</internalNodes>
+          <leafValues>
+            -3.5758399963378906e-01 3.0189147591590881e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 8 -->
+    <_>
+      <maxWeakCount>7</maxWeakCount>
+      <stageThreshold>-1.8500267267227173e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 24 8.6708679795265198e-02</internalNodes>
+          <leafValues>
+            -7.9442840814590454e-01 1.0810811072587967e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 82 1.7400816082954407e-02</internalNodes>
+          <leafValues>
+            1.8554034829139709e-01 -7.3763591051101685e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 78 1.3504633679986000e-02</internalNodes>
+          <leafValues>
+            2.7400189638137817e-01 -5.5246275663375854e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 64 2.9699092730879784e-02</internalNodes>
+          <leafValues>
+            -3.7459930777549744e-01 3.5313826799392700e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 68 6.1203222721815109e-03</internalNodes>
+          <leafValues>
+            -7.2172242403030396e-01 1.5372082591056824e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 55 2.0938059315085411e-02</internalNodes>
+          <leafValues>
+            1.7848600447177887e-01 -6.2193882465362549e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 101 2.3123851045966148e-02</internalNodes>
+          <leafValues>
+            -4.6662136912345886e-01 2.5085303187370300e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 9 -->
+    <_>
+      <maxWeakCount>13</maxWeakCount>
+      <stageThreshold>-1.6803351640701294e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 24 8.7772220373153687e-02</internalNodes>
+          <leafValues>
+            -7.8802746534347534e-01 -4.7058824449777603e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 117 1.2598469853401184e-02</internalNodes>
+          <leafValues>
+            5.7282440364360809e-02 -6.2678974866867065e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 71 9.9358130246400833e-03</internalNodes>
+          <leafValues>
+            2.3418328166007996e-01 -4.4489425420761108e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 37 3.1478170305490494e-02</internalNodes>
+          <leafValues>
+            2.1007557213306427e-01 -4.8390990495681763e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 60 4.1430957615375519e-02</internalNodes>
+          <leafValues>
+            -3.4399285912513733e-01 3.3910584449768066e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 114 5.6300118565559387e-02</internalNodes>
+          <leafValues>
+            1.1355890333652496e-01 -8.0750000476837158e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 107 2.8052104637026787e-02</internalNodes>
+          <leafValues>
+            -4.3136632442474365e-01 2.3159024119377136e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 50 2.3347366601228714e-02</internalNodes>
+          <leafValues>
+            1.6445210576057434e-01 -5.1901412010192871e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 18 1.9320113584399223e-02</internalNodes>
+          <leafValues>
+            -5.8764863014221191e-01 1.6105888783931732e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 9 3.0090132728219032e-02</internalNodes>
+          <leafValues>
+            6.1457935720682144e-02 -9.5212757587432861e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 12 3.5748790949583054e-02</internalNodes>
+          <leafValues>
+            7.3797062039375305e-02 -7.8767728805541992e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 115 9.6050975844264030e-03</internalNodes>
+          <leafValues>
+            -8.4907042980194092e-01 6.5220989286899567e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 1 1.0655755177140236e-02</internalNodes>
+          <leafValues>
+            -4.4589489698410034e-01 1.6974945366382599e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 10 -->
+    <_>
+      <maxWeakCount>13</maxWeakCount>
+      <stageThreshold>-1.6911443471908569e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 60 9.4691313803195953e-02</internalNodes>
+          <leafValues>
+            -7.6923078298568726e-01 -1.7714285850524902e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 102 2.8193121775984764e-02</internalNodes>
+          <leafValues>
+            -5.7806617021560669e-01 2.4638410657644272e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 112 1.7721656709909439e-02</internalNodes>
+          <leafValues>
+            -4.3177089095115662e-01 2.4023273587226868e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 73 7.3235044255852699e-03</internalNodes>
+          <leafValues>
+            4.2875179648399353e-01 -2.5087639689445496e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 84 6.1797061935067177e-03</internalNodes>
+          <leafValues>
+            -7.2054910659790039e-01 9.1763995587825775e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 23 6.0325367376208305e-03</internalNodes>
+          <leafValues>
+            -7.8638535737991333e-01 1.1249751597642899e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 16 6.2923207879066467e-02</internalNodes>
+          <leafValues>
+            7.4908606708049774e-02 -7.6645737886428833e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 117 1.6306867823004723e-02</internalNodes>
+          <leafValues>
+            1.5316689014434814e-01 -5.0505501031875610e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 66 1.8401682376861572e-02</internalNodes>
+          <leafValues>
+            -4.1077610850334167e-01 1.6197720170021057e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 91 2.9294867068529129e-02</internalNodes>
+          <leafValues>
+            1.4295971393585205e-01 -5.3160923719406128e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 34 3.2712139189243317e-02</internalNodes>
+          <leafValues>
+            1.3194321095943451e-01 -5.2809703350067139e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 48 1.7886586720123887e-03</internalNodes>
+          <leafValues>
+            -8.7340748310089111e-01 6.7238435149192810e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 30 6.0567528009414673e-02</internalNodes>
+          <leafValues>
+            6.3131488859653473e-02 -7.6234126091003418e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 11 -->
+    <_>
+      <maxWeakCount>14</maxWeakCount>
+      <stageThreshold>-1.5706135034561157e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 109 5.1824875175952911e-02</internalNodes>
+          <leafValues>
+            -7.9452055692672729e-01 -3.6741214990615845e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 64 4.3686855584383011e-02</internalNodes>
+          <leafValues>
+            -3.9945864677429199e-01 1.8674278259277344e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 9 9.0861935168504715e-03</internalNodes>
+          <leafValues>
+            1.8995063006877899e-01 -4.2096322774887085e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 53 4.4279068708419800e-02</internalNodes>
+          <leafValues>
+            -2.5590980052947998e-01 2.8985041379928589e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 0 3.7818090058863163e-03</internalNodes>
+          <leafValues>
+            -7.4479597806930542e-01 1.6308172047138214e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 80 1.1162911541759968e-02</internalNodes>
+          <leafValues>
+            3.0174088478088379e-01 -2.2439372539520264e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 41 1.9231252372264862e-02</internalNodes>
+          <leafValues>
+            -2.3171876370906830e-01 2.9943501949310303e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 58 8.5523396730422974e-02</internalNodes>
+          <leafValues>
+            -1.8910382688045502e-01 4.0922120213508606e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 72 5.0556793808937073e-02</internalNodes>
+          <leafValues>
+            8.6410187184810638e-02 -9.7901016473770142e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 31 4.3175164610147476e-02</internalNodes>
+          <leafValues>
+            -2.5624179840087891e-01 3.1604099273681641e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 94 1.0784974321722984e-02</internalNodes>
+          <leafValues>
+            -4.4598746299743652e-01 1.7163626849651337e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 76 9.2261828482151031e-02</internalNodes>
+          <leafValues>
+            -1.2830822169780731e-01 6.1376911401748657e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 79 1.0378629900515079e-02</internalNodes>
+          <leafValues>
+            -6.3444739580154419e-01 1.0885737091302872e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 69 5.4712016135454178e-02</internalNodes>
+          <leafValues>
+            -1.5382775664329529e-01 3.9923903346061707e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 12 -->
+    <_>
+      <maxWeakCount>20</maxWeakCount>
+      <stageThreshold>-1.7318967580795288e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 27 6.4907580614089966e-02</internalNodes>
+          <leafValues>
+            -7.7802687883377075e-01 -3.9393940567970276e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 46 5.7326935231685638e-02</internalNodes>
+          <leafValues>
+            -3.6158356070518494e-01 2.0924739539623260e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 53 7.4098445475101471e-02</internalNodes>
+          <leafValues>
+            -2.0421916246414185e-01 4.1164025664329529e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 109 2.7779571712017059e-02</internalNodes>
+          <leafValues>
+            -3.4665441513061523e-01 1.8405343592166901e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 85 6.0715260915458202e-03</internalNodes>
+          <leafValues>
+            -8.0254817008972168e-01 1.2020213901996613e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 98 2.2623453289270401e-02</internalNodes>
+          <leafValues>
+            6.2236484140157700e-02 -6.2605607509613037e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 43 5.7286705821752548e-02</internalNodes>
+          <leafValues>
+            -1.3449999690055847e-01 3.8037091493606567e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 11 4.7837808728218079e-02</internalNodes>
+          <leafValues>
+            9.8001830279827118e-02 -7.2389173507690430e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 40 1.0097971186041832e-02</internalNodes>
+          <leafValues>
+            -6.0216081142425537e-01 7.4802599847316742e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 70 2.5699164718389511e-02</internalNodes>
+          <leafValues>
+            1.2584494054317474e-01 -4.9276161193847656e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 29 7.8505232930183411e-02</internalNodes>
+          <leafValues>
+            4.6955995261669159e-02 -9.2525690793991089e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 2 6.2888242304325104e-02</internalNodes>
+          <leafValues>
+            -1.6640552878379822e-01 3.4106692671775818e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 33 4.2455963790416718e-02</internalNodes>
+          <leafValues>
+            1.1900773644447327e-01 -5.4745471477508545e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 103 1.3608254492282867e-02</internalNodes>
+          <leafValues>
+            -5.5091184377670288e-01 9.3900881707668304e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 21 3.2657168805599213e-02</internalNodes>
+          <leafValues>
+            -2.2146457433700562e-01 2.7830314636230469e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 45 1.8634529784321785e-02</internalNodes>
+          <leafValues>
+            1.1364850401878357e-01 -5.3676086664199829e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 67 1.4263939112424850e-02</internalNodes>
+          <leafValues>
+            -5.5675148963928223e-01 8.0764099955558777e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 94 2.7427611872553825e-02</internalNodes>
+          <leafValues>
+            1.4164577424526215e-01 -3.4924033284187317e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 10 7.8668825328350067e-02</internalNodes>
+          <leafValues>
+            9.7275316715240479e-02 -5.6916451454162598e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 12 3.0702371150255203e-02</internalNodes>
+          <leafValues>
+            7.0322610437870026e-02 -6.3950872421264648e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 13 -->
+    <_>
+      <maxWeakCount>17</maxWeakCount>
+      <stageThreshold>-1.5426293611526489e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 63 9.2433273792266846e-02</internalNodes>
+          <leafValues>
+            -7.4310183525085449e-01 -2.1739129722118378e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 77 2.4808876216411591e-02</internalNodes>
+          <leafValues>
+            -1.3816706836223602e-02 -6.6863799095153809e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 60 5.8729656040668488e-02</internalNodes>
+          <leafValues>
+            -2.5719538331031799e-01 2.5008192658424377e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 66 1.3569984585046768e-02</internalNodes>
+          <leafValues>
+            -5.0989216566085815e-01 1.9007067382335663e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 83 8.9339107275009155e-02</internalNodes>
+          <leafValues>
+            -1.0314214974641800e-01 5.8941680192947388e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 13 1.4689204096794128e-01</internalNodes>
+          <leafValues>
+            -1.0120414197444916e-01 6.5924268960952759e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 61 7.8383907675743103e-02</internalNodes>
+          <leafValues>
+            -1.4121848344802856e-01 3.7390038371086121e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 17 4.3044470250606537e-02</internalNodes>
+          <leafValues>
+            9.4390355050563812e-02 -6.8043839931488037e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 86 4.0255142375826836e-03</internalNodes>
+          <leafValues>
+            -7.8419083356857300e-01 7.7380888164043427e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 42 1.5131977386772633e-02</internalNodes>
+          <leafValues>
+            2.1304641664028168e-01 -2.7255257964134216e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 47 5.6528963148593903e-02</internalNodes>
+          <leafValues>
+            9.6554137766361237e-02 -7.2487413883209229e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 96 8.3117745816707611e-02</internalNodes>
+          <leafValues>
+            -1.6162914037704468e-01 4.7240468859672546e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 3 9.9458219483494759e-04</internalNodes>
+          <leafValues>
+            -9.1684269905090332e-01 7.4056230485439301e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 22 2.2483874112367630e-02</internalNodes>
+          <leafValues>
+            1.3238346576690674e-01 -3.4128358960151672e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 100 2.7538342401385307e-02</internalNodes>
+          <leafValues>
+            -3.3777469396591187e-01 1.5336644649505615e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 49 8.3842518506571651e-04</internalNodes>
+          <leafValues>
+            -7.7786898612976074e-01 5.2721466869115829e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 36 3.4148782491683960e-02</internalNodes>
+          <leafValues>
+            -1.7000330984592438e-01 2.8755292296409607e-01</leafValues></_></weakClassifiers></_>
+    <!-- stage 14 -->
+    <_>
+      <maxWeakCount>29</maxWeakCount>
+      <stageThreshold>-1.7770926952362061e+00</stageThreshold>
+      <weakClassifiers>
+        <_>
+          <internalNodes>
+            0 -1 44 1.0590080916881561e-01</internalNodes>
+          <leafValues>
+            -7.3482728004455566e-01 -2.0338982343673706e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 19 2.4527356028556824e-02</internalNodes>
+          <leafValues>
+            -4.4892695546150208e-01 6.4357765018939972e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 93 2.2538432851433754e-02</internalNodes>
+          <leafValues>
+            1.4886559545993805e-01 -3.3910125494003296e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 116 2.0312398672103882e-02</internalNodes>
+          <leafValues>
+            -4.3866449594497681e-01 1.2991753220558167e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 7 1.5453726053237915e-02</internalNodes>
+          <leafValues>
+            1.8062537908554077e-01 -3.7052097916603088e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 14 1.9491786137223244e-02</internalNodes>
+          <leafValues>
+            6.8122975528240204e-02 -6.0908871889114380e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 25 7.5544249266386032e-03</internalNodes>
+          <leafValues>
+            -7.6973330974578857e-01 5.5055972188711166e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 68 8.5777034983038902e-03</internalNodes>
+          <leafValues>
+            -4.6850192546844482e-01 7.9312913119792938e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 15 1.0990108549594879e-01</internalNodes>
+          <leafValues>
+            -8.2903929054737091e-02 5.5456936359405518e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 28 1.3683173805475235e-02</internalNodes>
+          <leafValues>
+            2.3034216463565826e-01 -2.5983789563179016e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 8 3.4626923501491547e-02</internalNodes>
+          <leafValues>
+            -1.1923124641180038e-01 4.0856292843818665e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 54 2.0583048462867737e-02</internalNodes>
+          <leafValues>
+            7.2199925780296326e-02 -6.4517408609390259e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 108 1.8885642290115356e-02</internalNodes>
+          <leafValues>
+            -4.4639295339584351e-01 8.6343534290790558e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 89 8.7392091751098633e-02</internalNodes>
+          <leafValues>
+            4.2137887328863144e-02 -9.2796438932418823e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 65 2.8903260827064514e-02</internalNodes>
+          <leafValues>
+            -2.4974662065505981e-01 1.5211756527423859e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 97 1.2857351452112198e-02</internalNodes>
+          <leafValues>
+            -6.0685580968856812e-01 7.4103370308876038e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 90 5.7335227727890015e-02</internalNodes>
+          <leafValues>
+            3.3660247921943665e-02 -1.</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 74 1.4289775863289833e-02</internalNodes>
+          <leafValues>
+            2.6864781975746155e-01 -1.7018561065196991e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 26 1.5006553381681442e-02</internalNodes>
+          <leafValues>
+            -1.4667832851409912e-01 3.0273336172103882e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 20 8.5868135094642639e-02</internalNodes>
+          <leafValues>
+            -8.5949882864952087e-02 4.6750396490097046e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 81 5.4459543898701668e-03</internalNodes>
+          <leafValues>
+            3.3994698524475098e-01 -1.3338525593280792e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 78 1.3047487009316683e-03</internalNodes>
+          <leafValues>
+            -7.2126477956771851e-01 7.1026325225830078e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 38 3.5421214997768402e-02</internalNodes>
+          <leafValues>
+            7.6028607785701752e-02 -4.5552572607994080e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 108 5.7618014514446259e-02</internalNodes>
+          <leafValues>
+            -1.5900145471096039e-01 3.0483689904212952e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 4 3.0988140497356653e-03</internalNodes>
+          <leafValues>
+            -9.0698438882827759e-01 4.8764560371637344e-02</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 43 5.3737256675958633e-02</internalNodes>
+          <leafValues>
+            -1.5711383521556854e-01 2.9433035850524902e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 51 5.4746482521295547e-02</internalNodes>
+          <leafValues>
+            1.0115950554609299e-01 -4.1196402907371521e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 113 2.7519950643181801e-02</internalNodes>
+          <leafValues>
+            -2.3200055956840515e-01 1.7586031556129456e-01</leafValues></_>
+        <_>
+          <internalNodes>
+            0 -1 35 8.9057311415672302e-03</internalNodes>
+          <leafValues>
+            3.0097806453704834e-01 -1.5395416319370270e-01</leafValues></_></weakClassifiers></_></stages>
+  <features>
+    <_>
+      <rect>
+        0 0 8 8 11</rect></_>
+    <_>
+      <rect>
+        0 0 8 8 12</rect></_>
+    <_>
+      <rect>
+        0 0 8 8 17</rect></_>
+    <_>
+      <rect>
+        0 0 8 8 32</rect></_>
+    <_>
+      <rect>
+        0 4 8 8 9</rect></_>
+    <_>
+      <rect>
+        0 4 8 8 20</rect></_>
+    <_>
+      <rect>
+        0 8 8 8 22</rect></_>
+    <_>
+      <rect>
+        0 8 8 8 23</rect></_>
+    <_>
+      <rect>
+        0 8 8 8 30</rect></_>
+    <_>
+      <rect>
+        0 12 8 8 2</rect></_>
+    <_>
+      <rect>
+        0 12 8 8 8</rect></_>
+    <_>
+      <rect>
+        0 12 8 8 22</rect></_>
+    <_>
+      <rect>
+        0 12 8 8 23</rect></_>
+    <_>
+      <rect>
+        0 12 8 8 34</rect></_>
+    <_>
+      <rect>
+        0 16 8 8 1</rect></_>
+    <_>
+      <rect>
+        0 16 8 8 15</rect></_>
+    <_>
+      <rect>
+        0 16 8 8 26</rect></_>
+    <_>
+      <rect>
+        0 16 8 8 27</rect></_>
+    <_>
+      <rect>
+        0 16 8 8 31</rect></_>
+    <_>
+      <rect>
+        0 16 8 8 32</rect></_>
+    <_>
+      <rect>
+        0 16 8 8 33</rect></_>
+    <_>
+      <rect>
+        4 0 8 8 13</rect></_>
+    <_>
+      <rect>
+        4 0 8 8 15</rect></_>
+    <_>
+      <rect>
+        4 4 8 8 7</rect></_>
+    <_>
+      <rect>
+        4 8 8 8 25</rect></_>
+    <_>
+      <rect>
+        4 12 8 8 8</rect></_>
+    <_>
+      <rect>
+        4 12 8 8 19</rect></_>
+    <_>
+      <rect>
+        4 12 8 8 25</rect></_>
+    <_>
+      <rect>
+        4 16 8 8 15</rect></_>
+    <_>
+      <rect>
+        4 16 8 8 26</rect></_>
+    <_>
+      <rect>
+        4 16 8 8 27</rect></_>
+    <_>
+      <rect>
+        4 16 8 8 30</rect></_>
+    <_>
+      <rect>
+        4 16 8 8 31</rect></_>
+    <_>
+      <rect>
+        4 16 8 8 35</rect></_>
+    <_>
+      <rect>
+        8 0 8 8 1</rect></_>
+    <_>
+      <rect>
+        8 4 8 8 2</rect></_>
+    <_>
+      <rect>
+        8 4 8 8 3</rect></_>
+    <_>
+      <rect>
+        8 16 8 8 26</rect></_>
+    <_>
+      <rect>
+        8 16 8 8 35</rect></_>
+    <_>
+      <rect>
+        12 0 8 8 3</rect></_>
+    <_>
+      <rect>
+        12 0 8 8 27</rect></_>
+    <_>
+      <rect>
+        12 8 8 8 3</rect></_>
+    <_>
+      <rect>
+        12 8 8 8 20</rect></_>
+    <_>
+      <rect>
+        12 12 8 8 22</rect></_>
+    <_>
+      <rect>
+        12 12 8 8 27</rect></_>
+    <_>
+      <rect>
+        12 16 8 8 12</rect></_>
+    <_>
+      <rect>
+        12 16 8 8 21</rect></_>
+    <_>
+      <rect>
+        12 16 8 8 25</rect></_>
+    <_>
+      <rect>
+        16 0 8 8 9</rect></_>
+    <_>
+      <rect>
+        16 0 8 8 15</rect></_>
+    <_>
+      <rect>
+        16 0 8 8 31</rect></_>
+    <_>
+      <rect>
+        16 0 8 8 35</rect></_>
+    <_>
+      <rect>
+        16 4 8 8 3</rect></_>
+    <_>
+      <rect>
+        16 4 8 8 8</rect></_>
+    <_>
+      <rect>
+        16 4 8 8 32</rect></_>
+    <_>
+      <rect>
+        16 4 8 8 34</rect></_>
+    <_>
+      <rect>
+        16 8 8 8 31</rect></_>
+    <_>
+      <rect>
+        16 8 8 8 33</rect></_>
+    <_>
+      <rect>
+        16 12 8 8 0</rect></_>
+    <_>
+      <rect>
+        16 12 8 8 12</rect></_>
+    <_>
+      <rect>
+        16 12 8 8 18</rect></_>
+    <_>
+      <rect>
+        16 12 8 8 19</rect></_>
+    <_>
+      <rect>
+        16 16 8 8 12</rect></_>
+    <_>
+      <rect>
+        16 16 8 8 19</rect></_>
+    <_>
+      <rect>
+        16 16 8 8 20</rect></_>
+    <_>
+      <rect>
+        16 16 8 8 21</rect></_>
+    <_>
+      <rect>
+        16 16 8 8 22</rect></_>
+    <_>
+      <rect>
+        0 0 8 16 8</rect></_>
+    <_>
+      <rect>
+        0 0 8 16 12</rect></_>
+    <_>
+      <rect>
+        0 0 8 16 16</rect></_>
+    <_>
+      <rect>
+        0 0 8 16 18</rect></_>
+    <_>
+      <rect>
+        0 0 8 16 19</rect></_>
+    <_>
+      <rect>
+        0 0 8 16 21</rect></_>
+    <_>
+      <rect>
+        0 0 8 16 23</rect></_>
+    <_>
+      <rect>
+        0 0 8 16 26</rect></_>
+    <_>
+      <rect>
+        0 0 8 16 33</rect></_>
+    <_>
+      <rect>
+        0 0 8 16 34</rect></_>
+    <_>
+      <rect>
+        4 0 8 16 18</rect></_>
+    <_>
+      <rect>
+        4 0 8 16 19</rect></_>
+    <_>
+      <rect>
+        8 0 8 16 28</rect></_>
+    <_>
+      <rect>
+        12 0 8 16 1</rect></_>
+    <_>
+      <rect>
+        12 0 8 16 29</rect></_>
+    <_>
+      <rect>
+        12 0 8 16 34</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 0</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 3</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 4</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 5</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 18</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 19</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 28</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 30</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 31</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 33</rect></_>
+    <_>
+      <rect>
+        16 0 8 16 35</rect></_>
+    <_>
+      <rect>
+        0 0 16 8 6</rect></_>
+    <_>
+      <rect>
+        0 0 16 8 7</rect></_>
+    <_>
+      <rect>
+        0 0 16 8 8</rect></_>
+    <_>
+      <rect>
+        0 0 16 8 27</rect></_>
+    <_>
+      <rect>
+        0 0 16 8 33</rect></_>
+    <_>
+      <rect>
+        0 4 16 8 8</rect></_>
+    <_>
+      <rect>
+        0 4 16 8 17</rect></_>
+    <_>
+      <rect>
+        0 4 16 8 25</rect></_>
+    <_>
+      <rect>
+        0 4 16 8 27</rect></_>
+    <_>
+      <rect>
+        0 8 16 8 7</rect></_>
+    <_>
+      <rect>
+        0 8 16 8 9</rect></_>
+    <_>
+      <rect>
+        0 8 16 8 25</rect></_>
+    <_>
+      <rect>
+        0 8 16 8 27</rect></_>
+    <_>
+      <rect>
+        0 12 16 8 7</rect></_>
+    <_>
+      <rect>
+        0 12 16 8 25</rect></_>
+    <_>
+      <rect>
+        0 12 16 8 27</rect></_>
+    <_>
+      <rect>
+        0 16 16 8 7</rect></_>
+    <_>
+      <rect>
+        0 16 16 8 9</rect></_>
+    <_>
+      <rect>
+        0 16 16 8 23</rect></_>
+    <_>
+      <rect>
+        0 16 16 8 28</rect></_>
+    <_>
+      <rect>
+        0 16 16 8 35</rect></_>
+    <_>
+      <rect>
+        0 0 16 16 25</rect></_>
+    <_>
+      <rect>
+        0 0 16 16 27</rect></_>
+    <_>
+      <rect>
+        0 0 16 16 33</rect></_></features></cascade>
+</opencv_storage>

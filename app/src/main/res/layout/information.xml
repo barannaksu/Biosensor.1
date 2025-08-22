@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="InformationActivity">
+
+    <TextView
+        android:id="@+id/infoTextView"
+        android:layout_width="match_parent"
+        android:layout_height="270dp"
+        android:layout_marginStart="3dp"
+        android:layout_marginTop="68dp"
+        android:layout_marginEnd="3dp"
+        android:text="YENİ ANALİZ EKLE butonuna basıldıktan sonra analiz edilecek görselin seçimi yapılmalıdır. Uygulama görseldeki objeleri kendisi belirleyip numaralandırır. Kullanıcı bilgileri eksiksiz girildikten sonra referans obje numarası girilip SEÇ tuşuna basılmalıdır. Referans obje sarı renkle vurgulanır. Ardından ANALİZ tuşuna basılırsa, referans obje ile benzer görsel özelliklere sahip objeler yeşil, diğer objeler ise kırmızı renk ile vurgulanır. Analiz işleminin ardından KAYDET butonuna basılırsa, analiz edilmiş görsel ile birlikte kullanıcı bilgileri kaydedilebilir. En sağlıklı sonuç için görseldeki objelerin birbirinden ayrık pozisyonlarda olmaları ve görselde tespiti yapılan objeler dışında farklı obje olmaması önerilir. İyi analizler."
+        android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/understoodButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Anladım"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/infoTextView" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

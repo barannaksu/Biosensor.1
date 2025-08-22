@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\Users\lenovo\OneDrive\Desktop\bitirme\bitirme_2\Biosensor\openCV\.cxx\Debug\5i631z66\x86'
+ninja: no work to do.
